@@ -1,0 +1,14 @@
+# Runtime data — excluded from version control
+watchdog.db
+watchdog.db-shm
+watchdog.db-wal
+dashboard.jsonl
+
+# Generated visualizations
+*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
